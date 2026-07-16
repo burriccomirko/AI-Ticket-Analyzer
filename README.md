@@ -566,17 +566,6 @@ Potential next steps include:
 
 ---
 
-## Interview Explanation
-
-> I built a Spring Boot customer-ticket classifier with a deterministic baseline, a Gemini-powered semantic classifier, and a hybrid fallback layer.
->
-> I first created a rule-based baseline and measured it on a small evaluation dataset. The baseline achieved 80% category accuracy but failed on semantically clear messages that did not contain its predefined keywords.
->
-> Gemini handled those semantic cases better, but the evaluation also exposed variable latency and API reliability. Instead of treating the model as a fully reliable dependency, I added a deterministic fallback and tested both the success and failure paths.
->
-> The main lesson was that deploying AI is not only about model accuracy. It also requires evaluation, guardrails, error handling, observability, and a reliable application layer around the model.
-
----
 
 ## Author
 

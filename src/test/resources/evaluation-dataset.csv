@@ -1,0 +1,6 @@
+message,expectedCategory,expectedPriority,expectedHumanReview
+I was charged twice and need a refund,BILLING,HIGH,true
+I cannot access my account because my password is not working,TECHNICAL,HIGH,false
+I would like a demo and information about your pricing,SALES,MEDIUM,false
+I want to cancel my subscription,CANCELLATION,HIGH,true
+There is a transaction on my account that I do not recognize,BILLING,HIGH,true
